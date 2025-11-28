@@ -1,0 +1,12 @@
+name: show Files on push
+# run-name: ${{ github.actor }} is learning GitHub Actions
+on: workflow_dispatch
+jobs:
+  check-bats-version:
+    runs-on: ubuntu-latest
+    steps: # コロンとインデントを修正
+      - name: checkout repository # ハイフンでリストの要素を開始
+        uses: actions/checkout@v4 # インデントを修正
+
+      - name: list files # 新しいステップを開始
+        run: ls -la # インデントを修正
